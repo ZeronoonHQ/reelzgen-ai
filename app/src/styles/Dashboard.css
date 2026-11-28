@@ -1,0 +1,32 @@
+body{
+    background-color: #F5FAFF;
+}
+
+.timer-box {
+    background-color: rgba(208, 229, 242, 0.35);
+    border: solid #908888 0.5px;
+    width: 342.15px; /* Default width */
+    height: 174.37px;
+    border-radius: 25px;
+    box-shadow: 0 0 1px 1px rgba(0, 0, 0, 0.1);
+    margin: 0 0 10px 1px; /* Center the box */
+}
+
+/* Media query for mobile screens */
+@media (max-width: 600px) {
+    .timer-box {
+        width: 98%; /* Adjust width for mobile screens */
+    }
+}
+
+/* Base styling for the right-box (visible by default) */
+.right-box {
+    display: block; /* Visible on larger screens */
+}
+
+/* Media query for mobile screens */
+@media (max-width: 600px) {
+    .right-box {
+        display: none; /* Hidden on mobile screens */
+    }
+}

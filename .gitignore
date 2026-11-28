@@ -1,0 +1,41 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Environment files (keep the examples)
+.env
+.env.*
+!.env.example
+
+# Runtime output of the API (rendered videos, temp files)
+backend/public/videos/
+backend/temp/
+backend/output/
+backend/test-output/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Signing material and service credentials
+*.pem
+*.p12
+*.p8
+*.key
